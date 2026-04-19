@@ -140,7 +140,7 @@ export function AnimatedBackground() {
         transition={{
           duration: 20,
           repeat: Infinity,
-          ease: "easeInOut",
+          ease: "easeInOut" as const,
         }}
       />
       <motion.div
@@ -156,7 +156,7 @@ export function AnimatedBackground() {
         transition={{
           duration: 15,
           repeat: Infinity,
-          ease: "easeInOut",
+          ease: "easeInOut" as const,
         }}
       />
       <motion.div
@@ -171,7 +171,7 @@ export function AnimatedBackground() {
         transition={{
           duration: 30,
           repeat: Infinity,
-          ease: "linear",
+          ease: "linear" as const,
         }}
       />
 
